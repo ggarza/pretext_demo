@@ -1,0 +1,132 @@
+WARNING : Could not find a target 'html', but found a target 'web' with format='html'; using this target.
+INFO    : Building target web
+INFO    : XSL conversion of /Users/guillermo/Desktop/pretext_worksheet/source/main.ptx by /Users/guillermo/.ptx/2.38.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /Users/guillermo/.ptx/2.38.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : Generating any needed assets.
+INFO    : Finished generating assets.
+
+INFO    : Preparing to build into /Users/guillermo/Desktop/pretext_worksheet/output/web.
+INFO    : discovering source file's directory name: /Users/guillermo/Desktop/pretext_worksheet/source
+INFO    : verifying and expanding input directory: /Users/guillermo/Desktop/pretext_worksheet/source/../generated-assets
+INFO    : input directory expanded to absolute path: /Users/guillermo/Desktop/pretext_worksheet/generated-assets
+INFO    : verifying and expanding input directory: /Users/guillermo/Desktop/pretext_worksheet/source/../assets
+INFO    : input directory expanded to absolute path: /Users/guillermo/Desktop/pretext_worksheet/assets
+INFO    : discovering source file's directory name: /Users/guillermo/Desktop/pretext_worksheet/source
+INFO    : XSL conversion of /Users/guillermo/Desktop/pretext_worksheet/source/main.ptx by /Users/guillermo/.ptx/2.38.2/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : successful application of /Users/guillermo/.ptx/2.38.2/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : Downloading rs services file from https://runestone.academy/cdn/runestone/latest/webpack_static_imports.xml.
+INFO    : Runestone Services via online CDN query: version 7.13.4
+INFO    : Downloading Runestone Services, version 7.13.4
+INFO    : Extracting Runestone Services from archive file
+INFO    : Building custom css theme: theme-default-modern
+INFO    : converting /Users/guillermo/Desktop/pretext_worksheet/source/main.ptx to HTML in /var/folders/q5/qmp25bkd22gbcr9j272xk_pc0000gn/T/ptx-lotdskt8
+INFO    : XSL conversion of /Users/guillermo/Desktop/pretext_worksheet/source/main.ptx by /Users/guillermo/.ptx/2.38.2/core/xsl/pretext-html.xsl
+INFO    : messages from the log for XSL processing:
+ERROR   : * PTX:BUG:   an element ("pretext") does not know its level
+ERROR   : * PTX:BUG:   an element ("pretext") does not know its level
+INFO    : * runtime error, element 'variable'
+INFO    : * xsltApplySequenceConstructor: A potential infinite template recursion was detected.
+You can adjust xsltMaxDepth (--maxdepth) in order to raise the maximum number of nested template calls and variables/params (currently set to 3000).
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * chunk
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * intermediate
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * chunk
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * intermediate
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * chunk
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * intermediate
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * chunk
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * intermediate
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * chunk
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * intermediate
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * chunk
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * intermediate
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * chunk
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * intermediate
+INFO    : * unknown error
+INFO    : * unknown error
+INFO    : * chunk
+ERROR   : processing with /Users/guillermo/.ptx/2.38.2/core/xsl/pretext-html.xsl has failed
+
+CRITICAL: chunk
+INFO    : ------------------------
+CRITICAL: Failed to build without errors.  Exiting...
+INFO    : 
+----------------------------------------------------
+INFO    : While running pretext, the following errors occurred:
+
+INFO    : (see log messages above or in the 'logs' folder for more information)
+INFO    : ----------------------------------------------------

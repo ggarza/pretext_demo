@@ -1,0 +1,38 @@
+WARNING : Could not find a target 'html', but found a target 'web' with format='html'; using this target.
+INFO    : Building target web
+INFO    : XSL conversion of /Users/guillermo/Desktop/pretext_worksheet/source/main.ptx by /Users/guillermo/.ptx/2.38.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /Users/guillermo/.ptx/2.38.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : Generating any needed assets.
+INFO    : Finished generating assets.
+
+INFO    : Preparing to build into /Users/guillermo/Desktop/pretext_worksheet/output/web.
+INFO    : discovering source file's directory name: /Users/guillermo/Desktop/pretext_worksheet/source
+INFO    : verifying and expanding input directory: /Users/guillermo/Desktop/pretext_worksheet/source/../generated-assets
+INFO    : input directory expanded to absolute path: /Users/guillermo/Desktop/pretext_worksheet/generated-assets
+INFO    : verifying and expanding input directory: /Users/guillermo/Desktop/pretext_worksheet/source/../assets
+INFO    : input directory expanded to absolute path: /Users/guillermo/Desktop/pretext_worksheet/assets
+INFO    : discovering source file's directory name: /Users/guillermo/Desktop/pretext_worksheet/source
+INFO    : XSL conversion of /Users/guillermo/Desktop/pretext_worksheet/source/main.ptx by /Users/guillermo/.ptx/2.38.2/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : successful application of /Users/guillermo/.ptx/2.38.2/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : Downloading rs services file from https://runestone.academy/cdn/runestone/latest/webpack_static_imports.xml.
+INFO    : Runestone Services via online CDN query: version 7.13.4
+INFO    : Downloading Runestone Services, version 7.13.4
+INFO    : Extracting Runestone Services from archive file
+INFO    : Building custom css theme: theme-default-modern
+INFO    : converting /Users/guillermo/Desktop/pretext_worksheet/source/main.ptx to HTML in /var/folders/q5/qmp25bkd22gbcr9j272xk_pc0000gn/T/ptx-sczhmw5v
+INFO    : XSL conversion of /Users/guillermo/Desktop/pretext_worksheet/source/main.ptx by /Users/guillermo/.ptx/2.38.2/core/xsl/pretext-html.xsl
+INFO    : messages from the log for XSL processing:
+INFO    : * PTX:INFO:   checking all deprecated elements.
+WARNING : * PTX:DEPRECATE: (2024-10-08) elements previously included in a "titlepage" element inside the "frontmatter" (author, editor, credit, date, and event) should now be placed in "frontmatter/bibinfo".  To ensure a title page is created, put only the empty element "titlepage-items" inside "titlepage".  Until you move these elements, we will try to honor your intent. (1 time)
+INFO    : *              located within: "worksheet-article" (xml:id), "Calculus I" (title)
+INFO    : * --------------
+INFO    : successful application of /Users/guillermo/.ptx/2.38.2/core/xsl/pretext-html.xsl
+INFO    : Removing temporary directory /var/folders/q5/qmp25bkd22gbcr9j272xk_pc0000gn/T/ptx-sczhmw5v
+INFO    : Removing temporary directory /var/folders/q5/qmp25bkd22gbcr9j272xk_pc0000gn/T/ptx-ezp4btpd
+INFO    : 
+Finished build for target web. Run `pretext view web` to see the results.
+
+INFO    : 
+Success!  Built requested target(s) without errors.
+
+INFO    : 

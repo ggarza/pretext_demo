@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+
+  <docinfo>
+
+    <document-id>authorslastnamelowercase-ShortTitleCamelCase</document-id>
+
+    <macros>\newcommand{\foo}{b^{ar}}</macros>
+    <latex-image-preamble>\usepackage{tikz}</latex-image-preamble>
+  </docinfo>
+
+
+
+<article xml:id="worksheet-article">
+    <title>Calculus I</title>
+    <subtitle>Worksheet: Introduction to Derivatives</subtitle>
+
+    <frontmatter>
+      <titlepage>
+        <author>
+          <personname>Guillermo Bernal</personname>
+        </author>
+        <date><today /></date>
+      </titlepage>
+    </frontmatter>
+
+    <section xml:id="sec-derivative-rules">
+      <title>Derivative Rules Practice</title>
+
+      <introduction>
+        <p>
+          Apply the derivative rules we have developed in class.
+          Show all steps and simplify your answers completely.
+        </p>
+      </introduction>
+
+      <worksheet xml:id="ws-derivatives">
+        <title>Practice Problems</title>
+
+        <exercise xml:id="ex-power-rule">
+          <statement>
+            <p>
+              Find the derivative of <m>f(x) = 3x^4 - 5x^2 + 7x - 2</m>.
+            </p>
+          </statement>
+          <solution>
+            <p>
+              Applying the power rule to each term:
+              <me>f'(x) = 12x^3 - 10x + 7.</me>
+            </p>
+          </solution>
+        </exercise>
+
+        <exercise xml:id="ex-product-rule">
+          <statement>
+            <p>
+              Find <m>\dd{y}{x}</m> if <m>y = x^2 \sin(x)</m>.
+            </p>
+          </statement>
+          <hint>
+            <p>Use the product rule: <m>(uv)' = u'v + uv'</m>.</p>
+          </hint>
+          <solution>
+            <p>
+              Let <m>u = x^2</m> and <m>v = \sin(x)</m>. Then:
+              <me>\dd{y}{x} = 2x\sin(x) + x^2\cos(x).</me>
+            </p>
+          </solution>
+        </exercise>
+
+        <exercise xml:id="ex-chain-rule">
+          <statement>
+            <p>
+              Find <m>g'(x)</m> where <m>g(x) = (3x^2 + 1)^5</m>.
+            </p>
+          </statement>
+          <solution>
+            <p>
+              By the chain rule:
+              <me>g'(x) = 5(3x^2 + 1)^4 \cdot 6x = 30x(3x^2+1)^4.</me>
+            </p>
+          </solution>
+        </exercise>
+
+      </worksheet>
+    </section>
+
+  </article>
+
+
+
+</pretext>
